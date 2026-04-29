@@ -1,0 +1,22 @@
+.loader-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100hv;
+
+}
+
+.modern-loader{
+    width: 70px;
+    height: 70px;
+    border: 6px solid #eee;
+    border-top: 6px solid black;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform: rotate(360deg);
+    }
+}
